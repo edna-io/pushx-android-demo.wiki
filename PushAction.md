@@ -14,6 +14,17 @@
     
     }
 ```
+В классе PushAction можно получить доступ к дополнительному параметру сообщения — настраиваемой паре `ключ:значение`.
+В примере ключом является «someKey»:
+
+```kotlin
+    intent?.extras?.getParcelable<PushAction>("action")?.let {
+        val extraParams = intent.extras?.getBundle("action_params")
+		   var value = extraParams.getString("someKey")
+}
+
+```
+
 
 Общие методы класса:
 
