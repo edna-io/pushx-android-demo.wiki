@@ -12,3 +12,4 @@
 ## Дополнительно
 
 - [[Если в приложении уже реализован собственный Configuration.Provider|Configuration.Provider]]
+- [[Инициализация библиотеки|PushXInitializer]]

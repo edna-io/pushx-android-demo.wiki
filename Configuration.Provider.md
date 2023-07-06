@@ -12,3 +12,18 @@
         //…
     }
 ```
+
+и удалить инициализатор библиотеки com.edna.android.push_x.PushXInitializer из androidx.startup.InitializationProvider в манифесте приложения:
+
+```xml
+    <provider
+        android:name="androidx.startup.InitializationProvider"
+        android:authorities="${applicationId}.androidx-startup"
+        tools:node="merge">
+    <!-- other initializers -->
+        <meta-data
+            android:name="com.edna.android.push_x.PushXInitializer"
+            android:value="androidx.startup"
+            tools:node="remove" /> <!-- only if using manual initialization -->
+    </provider>
+```
