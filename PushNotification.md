@@ -50,7 +50,7 @@
 </td></tr>
 <tr><td>
 
-`smallIconUrl`
+`logoURL`
 </td><td>
 
 `String`
@@ -86,7 +86,7 @@
 </td></tr>
 <tr><td>
 
-`largeIconUrl`
+`bigPictureUrl`
 </td><td>
 
 `String`
