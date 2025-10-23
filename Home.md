@@ -6,6 +6,8 @@
 
 ### Библиотека com.edna.android:push-x
 
+Актуальная версия - [[2.6.0|ReleaseNotes]]
+
 - [[PushX]]
 - [[PushXEventHandler]]
 - [[PushNotification]]
@@ -15,15 +17,21 @@
 
 - [[Huawei]]
 
+### Библиотека com.edna.android:push-x-rustore
+
+- [[Rustore]]
+
 ### Дополнительно
 
+- [[История версий|ReleaseNotes]]
 - [[Если в приложении уже реализован собственный Configuration.Provider|Configuration.Provider]]
-
+- [[Инициализация библиотеки|PushXInitializer]]
+- [[Переход в стороннее приложение|CatchDeepLink]]
 ---
 
 Не является гидом по интеграции.
 
-Гид по интеграции на русском https://docs.edna.ru/kb/podkljuchenie-pushej-android
+Гид по интеграции на русском https://docs-pulse.edna.ru/docs/channel/push/channel-push-android
 
 Guide in English https://docs.edna.io/kb/enabling-android-push-notifications/
 

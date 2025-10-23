@@ -6,4 +6,4 @@
 
 Библиотека не предполагает взаимодействия с приложением, и взаимодействует только с библиотекой com.edna.android:push-x
 
-[[Подробнее о действиях необходимых для подключения отправки push-уведомлений через облако Huawei|https://docs.edna.ru/kb/podkljuchenie-pushej-huawei-k-zaregistrirovannomu-prilozheniju/]]
+[[Подробнее о действиях необходимых для подключения отправки push-уведомлений через облако Huawei|https://docs-pulse.edna.ru/docs/channel/push/channel-push-huawei]]
